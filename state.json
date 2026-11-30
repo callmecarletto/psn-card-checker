@@ -11,16 +11,16 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-10-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 10 EUR (IT) PSN Key ITALY",
-        "price": 8.91,
-        "discount": 10.9,
+        "price": 9.23,
+        "discount": 7.7,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
       },
       "https://www.eneba.com/it/psn-playstation-network-card-20-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 20 EUR (IT) PSN Key ITALY",
-        "price": 16.95,
-        "discount": 15.3,
+        "price": 18.06,
+        "discount": 9.7,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -83,7 +83,7 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-150-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 150 EUR (IT) PSN Key ITALY",
-        "price": 137.5,
+        "price": 137.51,
         "discount": 8.3,
         "in_stock": true,
         "alerted_price": null,
@@ -91,16 +91,16 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-45-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 45 EUR (IT) PSN Key ITALY",
-        "price": 42.62,
-        "discount": 5.3,
+        "price": 42.57,
+        "discount": 5.4,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
       },
       "https://www.eneba.com/it/psn-playstation-network-card-90-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 90 EUR (IT) PSN Key ITALY",
-        "price": 101.49,
-        "discount": -12.8,
+        "price": 101.37,
+        "discount": -12.6,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -147,8 +147,8 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-40-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 40 EUR (IT) PSN Key ITALY",
-        "price": 40.34,
-        "discount": -0.9,
+        "price": 40.38,
+        "discount": -1.0,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -357,6 +357,6 @@
     "fail_count": 0,
     "blind_alert_sent": false,
     "tg_offset": 444165922,
-    "subscribers_enc": "gAAAAABrDQC5dsSAxAo65JZ01X7ccyEHb6TD2N9QzLvc448kU2pyeqhePA-O8Ij3xtdYnG_h21PABM9PbR3ZU6jXbLAy4VBZlKxWEI6X6evqKbUw9PqyuIGq-PcdP903VhmopX8Q48IARoj7IZwW6hkp0gpAD4sdLbALjTlTo72JTlnK28T8LNVJ_PxCyafKm9G1nnHClcHj"
+    "subscribers_enc": "gAAAAABrDVBZlQBRu7PGsIpiqG9FixW74obOt7GvcjQHFxpt8xsaeXP_bArl2Ft-HqzTReU2y_st9HNdYwcxrqHEa_hrVby2HS127yuTFnUTKUivmkMamV987PFMZjvXXwFAOYTHa6Ufk-0i1Qjx8aCKwpViY4Jpj1EFXu_ri0x6Z9vJdIyFhJQIWLnAdjjd3u6U-Oe8usco"
   }
 }
