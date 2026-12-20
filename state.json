@@ -11,8 +11,8 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-10-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 10 EUR (IT) PSN Key ITALY",
-        "price": 9.25,
-        "discount": 7.5,
+        "price": 9.24,
+        "discount": 7.6,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -35,8 +35,8 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-60-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 60 EUR (IT) PSN Key ITALY",
-        "price": 54.27,
-        "discount": 9.5,
+        "price": 54.19,
+        "discount": 9.7,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -75,7 +75,7 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-120-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 120 EUR (IT) PSN Key ITALY",
-        "price": 124.69,
+        "price": 124.68,
         "discount": -3.9,
         "in_stock": true,
         "alerted_price": null,
@@ -139,16 +139,16 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-30-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 30 EUR (IT) PSN Key ITALY",
-        "price": 30.55,
-        "discount": -1.8,
+        "price": 30.46,
+        "discount": -1.5,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
       },
       "https://www.eneba.com/it/psn-playstation-network-card-40-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 40 EUR (IT) PSN Key ITALY",
-        "price": 40.53,
-        "discount": -1.3,
+        "price": 40.45,
+        "discount": -1.1,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -357,6 +357,6 @@
     "fail_count": 0,
     "blind_alert_sent": false,
     "tg_offset": 444165926,
-    "subscribers_enc": "gAAAAABrJ3xCE8qyUuNamHSplBnlu1cFc16kPrvFzfsfmadunJAFRW6wKZq6XE_Xt6_zA1WyXlnLH5xOvOJiQxdF1jSawviAyVJ4vsO7sLhXudbeL4m_lJGhETAGaRTX899ixzlwBbeneGmcLYiShgU1ZoWT02H-NvLnM45tCI0zRTDYvLNrYEUfoBVF9lC1a7NjUjs-TmP3"
+    "subscribers_enc": "gAAAAABrJ8vuMiSYqTuVva_EblEbtKvJ8BFpkGjQGAqTJ3tDRuBijR4xJy9cf2ipDCAX9b75AlyTXkYDr3OsbqhxT2e6ZVJU8g_cb8t12FTs9QSoAWpF8Be3-5Y1QwgvLCPnFl2USDskmtqNHw9ZsdzsBAKMIr4rJ5WzGJz1UyMEGsM9xD3aBfb-I6yV-xNTFjY42OS6YlPt"
   }
 }
