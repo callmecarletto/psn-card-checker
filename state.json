@@ -35,7 +35,7 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-60-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 60 EUR (IT) PSN Key ITALY",
-        "price": 53.82,
+        "price": 53.8,
         "discount": 10.3,
         "in_stock": true,
         "alerted_price": null,
@@ -67,8 +67,8 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-75-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 75 EUR (IT) PSN Key ITALY",
-        "price": 70.14,
-        "discount": 6.5,
+        "price": 71.14,
+        "discount": 5.1,
         "in_stock": true,
         "alerted_price": null,
         "out_since": null
@@ -131,7 +131,7 @@
       },
       "https://www.eneba.com/it/psn-playstation-network-card-95-eur-it-psn-key-italy": {
         "title": "PlayStation Network Card 95 EUR (IT) PSN Key ITALY",
-        "price": 94.62,
+        "price": 94.59,
         "discount": 0.4,
         "in_stock": true,
         "alerted_price": null,
@@ -357,6 +357,6 @@
     "fail_count": 0,
     "blind_alert_sent": false,
     "tg_offset": 444165926,
-    "subscribers_enc": "gAAAAABrKkmH-DwCl1I8dGzES7Yc5De1MORBPdwoVJG96rnD4Az4ZXn7DPmFkNr--lIH9ADnxmkZJsOgh70hugaUk6c_2wT-SHrW4hlL2Ezb26CWuh3aB0i9rplNZyUVC0Pv4osxgBWNpCstLRw-gbyDUIyAZB65UhIyOpCFVHxEmMDSRxiO9SoqxPEukCdrwd3uQKsUUmjr"
+    "subscribers_enc": "gAAAAABrKpkSsAUVxNAxQrD3Ocq8Lc8TJuY1AlyNrBFuVWneLxpFpNI8durY48NouVYydYl5zp9BnxBaSgdmXgKdVBNE4BiPOiIL9Njg6U9vIAmZxZbdlpjYBQOgUwR5ibqaV0xBhp2KPZDeCabhVZ1wB_8d_qD4iEo0jFwkTIx9KBczFn0-DUz8ANBD3lm62KbqprMMC4JR"
   }
 }
